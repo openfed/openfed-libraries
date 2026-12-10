@@ -20,7 +20,7 @@
                 "version_normalized": "4.17.1.0",
                 "dist": {
                     "type": "zip",
-                    "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/notificationaggregator.zip"
+                    "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/notificationaggregator.zip"
                 },
                 "require": {
                     "oomphinc/composer-installers-extender": "^2.0"
