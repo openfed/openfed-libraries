@@ -20,7 +20,7 @@
                 "version_normalized": "4.17.1.0",
                 "dist": {
                     "type": "zip",
-                    "url": "https://download.ckeditor.com/uploadimage/releases/uploadimage_4.17.1.zip"
+                    "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/uploadimage.zip"
                 },
                 "require": {
                     "oomphinc/composer-installers-extender": "^2.0"
