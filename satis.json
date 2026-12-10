@@ -39,7 +39,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/uploadimage.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/uploadimage.zip",
           "type": "zip"
         }
       }
@@ -69,7 +69,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/uploadwidget.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/uploadwidget.zip",
           "type": "zip"
         }
       }
@@ -99,7 +99,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/filetools.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/filetools.zip",
           "type": "zip"
         }
       }
@@ -129,7 +129,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/notification.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/notification.zip",
           "type": "zip"
         }
       }
@@ -159,7 +159,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/notificationaggregator.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/notificationaggregator.zip",
           "type": "zip"
         }
       }
@@ -189,7 +189,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/templates.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/templates.zip",
           "type": "zip"
         }
       }
@@ -219,7 +219,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/find.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/find.zip",
           "type": "zip"
         }
       }
@@ -249,7 +249,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/link.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/link.zip",
           "type": "zip"
         }
       }
@@ -279,7 +279,7 @@
           "oomphinc/composer-installers-extender": "^2.0"
         },
         "dist": {
-          "url": "https://github.com/openfed/openfed-libraries/blob/master/legacy/fakeobjects.zip",
+          "url": "https://raw.githubusercontent.com/openfed/openfed-libraries/2c92b1b8cafa0ac60eea9e6e37bc7618f6c36c6d/legacy/fakeobjects.zip",
           "type": "zip"
         }
       }
